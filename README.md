@@ -22,3 +22,6 @@ Training data, blind test data, annotations in track folder format
 
 Limitations
 Feature-space SR fusion is the primary accuracy ceiling — multi-frame detail is fused after ResNet34 has already compressed raw pixels into abstract representations, discarding sub-pixel inter-frame information available at 14px resolution. Addressed in V8
+
+competition webpage: https://icpr26lrlpr.github.io/
+competition leaderboard: https://www.codabench.org/competitions/12259/#/results-tab
