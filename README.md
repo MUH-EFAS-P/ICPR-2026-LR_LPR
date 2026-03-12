@@ -1,7 +1,7 @@
 # ICPR-2026-LR_LPR
 
 ICPR 2026 Low-Resolution License Plate Recognition — V6 Alpha Star
-End-to-end multi-frame OCR pipeline for recognising license plates from low-resolution (14px height) surveillance footage. Achieves 68% full-plate accuracy on the ICPR 2026 benchmark.
+End-to-end multi-frame OCR pipeline for recognising license plates from low-resolution (14px height) surveillance footage. Achieves 69% full-plate accuracy on the ICPR 2026 benchmark.
 Architecture
 Spatial Transformer Network → ResNet34 backbone (stride-modified) → Attention Fusion (5 frames) → PixelShuffle SR Head → 2-layer BiLSTM → CTC Loss
 Key Design Decisions
